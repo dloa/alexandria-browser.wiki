@@ -52,18 +52,13 @@ ALEXANDRIA's Milestones
 * Demo walkthru of web publishing to NYC meetup group: [Click "demo walkthru 6/16"](https://alexandria.io/browser/#/36d3712ce343b070b4b7e1438e8368c60de0f87fa08065a33254502b1e9f215b)
 * Developed *autominer api* to automatically rent mining rigs depending on current conditions, by using the historian data that unidex pool has begun archiving into the blockchain. [Source Code](https://github.com/oipwg/autominer-api)
 
-###Fall 2016
+###Fall & Winter 2016
 * Added support for a number of new media types to web-publisher (Podcast, Book, Movie, Thing, HTML)
 * Integrated Coinbase's "Buy Widget" into paywall-web and tradebot-web to let end users buy Bitcoin using their credit or debit card.
-
-###Winter 2016
-* eVue joins the OIP working group
-* WeGetMusic joins the OIP working group
-* Tokenly joins the OIP working group and begins building their front end on the Open Index Protocol
 
 ---
 
 ###Currently in development
 * Full unfurling preview support for social media platforms
 * universal browser extension to turn the whole web into our front end
-* "cloud" rights locker for media purchases (tokenly protocol integration)
+* "cloud" rights locker for media purchases
