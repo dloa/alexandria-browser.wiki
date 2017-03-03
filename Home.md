@@ -67,9 +67,3 @@ ALEXANDRIA's Milestones
 * Full unfurling preview support for social media platforms
 * universal browser extension to turn the whole web into our front end
 * "cloud" rights locker for media purchases (tokenly protocol integration)
-
----
-
-###video demos:
-https://alexandria.io/dev-browser/media/5a8147
-<iframe src="https://alexandria.io/browser/artifact.html#5a8147046e2f0a04515873ff866fabaef0dee960a8e684099a4967cffee7fa0c" width="800px" height="600px"></iframe>
