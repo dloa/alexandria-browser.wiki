@@ -6,7 +6,7 @@ ALEXANDRIA's Milestones
 
 ###Spring 2014
 * **February** Devon Read & Amy Oliveira initially propose two ideas for ["ArchiveChain"](https://forum.ethereum.org/discussion/440/) & ["MovieCoin"](https://forum.ethereum.org/discussion/427/) on an Ethereum "DApps" discussion board.
-* **March** [Ryan Taylor](https://twitter.com/AdjyLeak), a web developer on ethereum and bitcoin magazine and so on, and [Joseph Fiscella](https://www.youtube.com/watch?v=0U7MXAYCXGc), an early beleiver in Florincoin and one of the early voices in the coloredcoin discussion join the project.
+* **March** [Ryan Taylor](https://twitter.com/AdjyLeak), a web developer for Ethereum and Bitcoin Magazine, and [Joseph Fiscella](https://www.youtube.com/watch?v=0U7MXAYCXGc), an early believer in Florincoin and one of the early voices in the coloredcoin discussion join the project.
 * **April** Blockchain Technology Group is founded & Devon presents the concepts that will eventually become Alexandria to an Ethereum meetup group in San Diego: [Video (Choose **Apr 14 - Introducing the Idea to a Meetup**)](https://alexandria.io/browser/#/5a8147046e2f0a04515873ff866fabaef0dee960a8e684099a4967cffee7fa0c)
 
 ###Summer 2014
@@ -15,7 +15,7 @@ ALEXANDRIA's Milestones
 * [one of our first data messages](https://explorer.alexandria.io/tx/?txid=c1e8349cf8df84762c3e4b4111de35897774e0ad6aaf21e9e18fe0f6d4a113bb)
 
 ###Fall 2014
-* Demoed a POC of 'clouds of history' from the twitterverse at Vegas InsideBitcoins, got fantastic responses to the idea of storing media files using similar methods, so that they are safely retreivable forever
+* Demoed a proof of concept of 'clouds of history' from the twitterverse at Inside Bitcoins Las Vegas, got fantastic responses to the idea of storing media files using similar methods, so that they are safely retrievable forever
 
 ---
 
